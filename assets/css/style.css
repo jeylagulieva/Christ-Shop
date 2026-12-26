@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lora", serif;
+    font-size: 14px;
+    color: #7d7d7d;
+    background-color: #eff2f5;
+}
+
+a {
+    color: #7d7d7d;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #e11515;
+}
+
+button {
+    font-family: "Lora", serif;
+    color: #7d7d7d;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: white;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px dashed #bababa;
+}
+
+.social {
+    width: 40%;
+    font-size: 16px;
+}
+
+.social a {
+    margin-right: 10px;
+}
+
+.account {
+    width: 40%;
+    text-align: right;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.account a {
+    margin-right: 15px;
+}
+
+.cart-btn {
+    font-size: 15px;
+}
+
+.cart-count {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Telefon */
+@media (max-width: 767px) {
+    .header-top {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .social,
+    .account {
+        width: 100%;
+        text-align: center;
+    }
+}
