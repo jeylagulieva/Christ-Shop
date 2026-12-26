@@ -74,7 +74,6 @@ header {
     font-weight: bold;
 }
 
-/* Telefon */
 @media (max-width: 767px) {
     .header-top {
         flex-direction: column;
@@ -85,5 +84,153 @@ header {
     .account {
         width: 100%;
         text-align: center;
+    }
+}
+
+.menu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 80px;
+}
+
+.menu {
+    display: flex;
+    gap: 44px;
+    list-style: none;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    font-weight: bold;
+    line-height: 80px;
+}
+
+.menu .active {
+    color: #e11515;
+}
+
+.sub-menu {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    z-index: 10;
+    width: 180px;
+    padding: 10px 20px;
+    background-color: white;
+    list-style: none;
+}
+
+.menu li:hover .sub-menu {
+    display: block;
+}
+
+.sub-menu a {
+    display: block;
+    font-weight: normal;
+    line-height: 35px;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 20px;
+}
+
+.plus-btn {
+    display: none;
+}
+
+.search-btn {
+    font-size: 16px;
+}
+
+.search-btn:hover {
+    color: #e11515;
+}
+
+.search-box {
+    display: none;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    z-index: 10;
+    width: 30%;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    font-family: "Lora", serif;
+}
+
+.search-box.open {
+    display: block;
+}
+
+@media (max-width: 991px) {
+    .menu {
+        gap: 25px;
+    }
+
+    .search-box {
+        width: 50%;
+    }
+}
+
+@media (max-width: 767px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        z-index: 10;
+        width: 100%;
+        padding: 10px 20px;
+        background-color: white;
+    }
+
+    .menu.open {
+        display: block;
+    }
+
+    .menu a {
+        line-height: 40px;
+    }
+
+        .plus-btn {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .sub-menu {
+        position: static;
+        padding: 0 20px;
+    }
+
+    .menu li:hover .sub-menu {
+        display: none;
+    }
+
+    .menu li .sub-menu.open {
+        display: block;
+    }
+
+    .search-box {
+        width: 100%;
     }
 }
