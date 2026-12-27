@@ -53,3 +53,14 @@ window.addEventListener("scroll", function () {
 upBtn.addEventListener("click", function () {
     window.scrollTo(0, 0);
 });
+
+const cartBtn = document.querySelector(".cart-btn");
+const cartBox = document.querySelector(".cart-box");
+
+cartBtn.addEventListener("click", function () {
+    cartBox.classList.toggle("open");
+});
+
+window.addEventListener("scroll", function () {
+    cartBox.classList.remove("open");
+});

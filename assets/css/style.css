@@ -1007,3 +1007,87 @@ footer {
         display: none;
     }
 }
+
+.account {
+    position: relative;
+}
+
+.cart-box {
+    display: none;
+    position: absolute;
+    top: 40px;
+    right: 0;
+    z-index: 10;
+    width: 280px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 2px 5px #cccccc;
+    text-align: left;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.cart-box.open {
+    display: block;
+}
+
+.cart-items {
+    max-height: 320px;
+    overflow: auto;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    color: #4d4d4d;
+}
+
+.account .check-btn {
+    display: block;
+    margin: 0;
+    background-color: #e11515;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    line-height: 36px;
+}
+
+.account .check-btn:hover {
+    background-color: #ca1313;
+}
+
+#page-title {
+    padding: 11.1% 0;
+    background-image: url("../images/page-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+#page-title h1 {
+    font-size: 40px;
+    line-height: 40px;
+    color: white;
+}
+
+#shop {
+    padding: 120px 0;
+}
+
+@media (max-width: 991px) {
+    #page-title {
+        padding: 120px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    #page-title {
+        padding: 60px 0;
+    }
+
+    #page-title h1 {
+        font-size: 18px;
+        line-height: 18px;
+    }
+}

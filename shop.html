@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christ - Shop</title>
+    <link rel="icon" href="./assets/images/logo.png">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-top">
+
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+
+            <a href="index.html"><img src="./assets/images/logo.png" alt="logo"></a>
+
+            <div class="account">
+                <a href="#">MY ACCOUNT</a>
+                <a href="wishlist.html">WISHLIST</a>
+                <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> <span class="cart-count">0</span></button>
+
+                <div class="cart-box">
+                    <div class="cart-items">
+                        <p>Your cart is empty.</p>
+                    </div>
+                    <p class="cart-total">TOTAL <span>$0</span></p>
+                    <a href="#" class="check-btn">CHECK OUT</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="header-bottom">
+            <div class="container menu-row">
+                <a href="index.html" class="small-logo"><img src="./assets/images/logo.png" alt="logo"></a>
+
+                <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+
+                <nav>
+                    <ul class="menu">
+                        <li><a href="index.html">HOME</a></li>
+                        <li>
+                            <a href="shop.html" class="active">SHOP</a>
+                            <button class="plus-btn">+</button>
+                            <ul class="sub-menu">
+                                <li><a href="shop.html">Shop Page</a></li>
+                                <li><a href="product-details.html">Product Details</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">ABOUT</a></li>
+                        <li>
+                            <a href="#">PAGES</a>
+                            <button class="plus-btn">+</button>
+                            <ul class="sub-menu">
+                                <li><a href="wishlist.html">Wishlist</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="index.html#blog">BLOG</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="page-title">
+            <h1>SHOP PAGE</h1>
+        </section>
+
+        <section id="shop">
+            <div class="container">
+
+                <div class="product-row">
+
+                    <div class="product" data-id="1">
+                        <div class="product-img">
+                            <a href="product-details.html?id=1"><img src="./assets/images/product/1.jpg"
+                                    alt="Holiday Candle"></a>
+                            <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+                            <span class="new-label">New</span>
+                        </div>
+                        <h3><a href="product-details.html?id=1">Holiday Candle</a></h3>
+                        <a href="shop.html">Catalog</a>
+                        <p class="price">$38</p>
+                        <button class="cart-add">ADD TO CART</button>
+                    </div>
+
+                    <div class="product" data-id="2">
+                        <div class="product-img">
+                            <a href="product-details.html?id=2"><img src="./assets/images/product/2.jpg"
+                                    alt="Christmas Tree"></a>
+                            <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <h3><a href="product-details.html?id=2">Christmas Tree</a></h3>
+                        <a href="shop.html">Catalog</a>
+                        <p class="price">$38</p>
+                        <button class="cart-add">ADD TO CART</button>
+                    </div>
+
+                    <div class="product" data-id="3">
+                        <div class="product-img">
+                            <a href="product-details.html?id=3"><img src="./assets/images/product/3.jpg"
+                                    alt="Santa Claus Doll"></a>
+                            <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <h3><a href="product-details.html?id=3">Santa Claus Doll</a></h3>
+                        <a href="shop.html">Catalog</a>
+                        <p class="price">$38</p>
+                        <button class="cart-add">ADD TO CART</button>
+                    </div>
+
+                    <div class="product" data-id="4">
+                        <div class="product-img">
+                            <a href="product-details.html?id=4"><img src="./assets/images/product/4.jpg"
+                                    alt="Holiday Cap"></a>
+                            <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+                            <span class="new-label">New</span>
+                        </div>
+                        <h3><a href="product-details.html?id=4">Holiday Cap</a></h3>
+                        <a href="shop.html">Catalog</a>
+                        <p class="price">$38</p>
+                        <button class="cart-add">ADD TO CART</button>
+                    </div>
+
+                    <div class="product" data-id="5">
+                        <div class="product-img">
+                            <a href="product-details.html?id=5"><img src="./assets/images/product/5.jpg"
+                                    alt="Holiday Doll"></a>
+                            <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <h3><a href="product-details.html?id=5">Holiday Doll</a></h3>
+                        <a href="shop.html">Catalog</a>
+                        <p class="price">$38</p>
+                        <button class="cart-add">ADD TO CART</button>
+                    </div>
+
+                    <div class="product" data-id="6">
+                        <div class="product-img">
+                            <a href="product-details.html?id=6"><img src="./assets/images/product/6.jpg"
+                                    alt="Holiday Candle"></a>
+                            <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <h3><a href="product-details.html?id=6">Holiday Candle</a></h3>
+                        <a href="shop.html">Catalog</a>
+                        <p class="price">$38</p>
+                        <button class="cart-add">ADD TO CART</button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+
+            <div class="footer-row">
+
+                <div class="footer-big">
+                    <img src="./assets/images/footer-logo.png" alt="logo">
+                    <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is not simply random text.</p>
+                </div>
+
+                <div class="footer-small">
+                    <h3>Information</h3>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Team member</a></li>
+                        <li><a href="#">Client</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-small">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="shop.html">Costumes</a></li>
+                        <li><a href="shop.html">Lights</a></li>
+                        <li><a href="shop.html">Christmas Trees</a></li>
+                        <li><a href="shop.html">Decorations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-big">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><span>Address:</span> Crossroad street 123</li>
+                        <li><span>Phone:</span> +99 859 658 589</li>
+                        <li><span>Fax:</span> +55 784 758 5</li>
+                        <li><span>Email:</span> christ@email.com</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="footer-bottom">Christ Shop 2026</p>
+
+        </div>
+
+        <button class="up-btn"><i class="fa-solid fa-chevron-up"></i></button>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
