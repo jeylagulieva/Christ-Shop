@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christ - Wishlist</title>
+    <link rel="icon" href="./assets/images/logo.png">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-top">
+
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+
+            <a href="index.html"><img src="./assets/images/logo.png" alt="logo"></a>
+
+            <div class="account">
+                <a href="#">MY ACCOUNT</a>
+                <a href="wishlist.html">WISHLIST</a>
+                <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> <span class="cart-count">0</span></button>
+
+                <div class="cart-box">
+                    <div class="cart-items">
+                        <p>Your cart is empty.</p>
+                    </div>
+                    <p class="cart-total">TOTAL <span>$0</span></p>
+                    <a href="#" class="check-btn">CHECK OUT</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="header-bottom">
+            <div class="container menu-row">
+                <a href="index.html" class="small-logo"><img src="./assets/images/logo.png" alt="logo"></a>
+
+                <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+
+                <nav>
+                    <ul class="menu">
+                        <li><a href="index.html">HOME</a></li>
+                        <li>
+                            <a href="shop.html">SHOP</a>
+                            <button class="plus-btn">+</button>
+                            <ul class="sub-menu">
+                                <li><a href="shop.html">Shop Page</a></li>
+                                <li><a href="product-details.html">Product Details</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">ABOUT</a></li>
+                        <li>
+                            <a href="#" class="active">PAGES</a>
+                            <button class="plus-btn">+</button>
+                            <ul class="sub-menu">
+                                <li><a href="wishlist.html">Wishlist</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="index.html#blog">BLOG</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="page-title">
+            <h1>WISHLIST</h1>
+        </section>
+
+        <section id="wishlist">
+            <div class="container">
+
+                <div class="table-box">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>IMAGE</th>
+                                <th>PRODUCT NAME</th>
+                                <th>STOCK STATUS</th>
+                                <th>PRICE</th>
+                                <th>ADD TO CART</th>
+                            </tr>
+                        </thead>
+                        <tbody class="wishlist-rows"></tbody>
+                    </table>
+                </div>
+                <p class="wishlist-empty"></p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+
+            <div class="footer-row">
+
+                <div class="footer-big">
+                    <img src="./assets/images/footer-logo.png" alt="logo">
+                    <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is not simply random text.</p>
+                </div>
+
+                <div class="footer-small">
+                    <h3>Information</h3>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Team member</a></li>
+                        <li><a href="#">Client</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-small">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="shop.html">Costumes</a></li>
+                        <li><a href="shop.html">Lights</a></li>
+                        <li><a href="shop.html">Christmas Trees</a></li>
+                        <li><a href="shop.html">Decorations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-big">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><span>Address:</span> Crossroad street 123</li>
+                        <li><span>Phone:</span> +99 859 658 589</li>
+                        <li><span>Fax:</span> +55 784 758 5</li>
+                        <li><span>Email:</span> christ@email.com</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="footer-bottom">Christ Shop 2026</p>
+
+        </div>
+
+        <button class="up-btn"><i class="fa-solid fa-chevron-up"></i></button>
+    </footer>
+    <script src="./assets/js/products.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/wishlist.js"></script>
+</body>
+
+</html>

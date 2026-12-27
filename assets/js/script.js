@@ -131,3 +131,32 @@ addBtns.forEach(function (btn) {
 });
 
 showCart();
+
+const heartBtns = document.querySelectorAll(".heart-btn");
+
+let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+function saveWishlist() {
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+}
+
+function addToWishlist(id) {
+    if (!wishlist.includes(id)) {
+        wishlist.push(id);
+    }
+
+    saveWishlist();
+}
+
+heartBtns.forEach(function (btn) {
+    const id = btn.closest(".product").dataset.id;
+
+    if (wishlist.includes(id)) {
+        btn.classList.add("active");
+    }
+
+    btn.addEventListener("click", function () {
+        addToWishlist(id);
+        btn.classList.add("active");
+    });
+});

@@ -1411,3 +1411,59 @@ footer {
     line-height: 20px;
     color: #4d4d4d;
 }
+
+.heart-btn.active {
+    background-color: #e11515;
+}
+
+.details-heart.active {
+    color: #e11515;
+}
+
+#wishlist {
+    padding: 120px 0;
+}
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    white-space: nowrap;
+}
+
+th {
+    font-weight: normal;
+    line-height: 24px;
+    color: #4d4d4d;
+}
+
+td img {
+    display: block;
+    width: 100px;
+    margin: 0 auto;
+}
+
+td a {
+    font-size: 18px;
+    color: #4d4d4d;
+}
+
+.in-stock {
+    color: #30b878;
+}
+
+.wishlist-empty {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 18px;
+}

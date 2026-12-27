@@ -42,3 +42,14 @@ minusBtn.addEventListener("click", function () {
 document.querySelector(".details-cart").addEventListener("click", function () {
     addToCart(id, number);
 });
+
+const detailsHeart = document.querySelector(".details-heart");
+
+if (wishlist.includes(id)) {
+    detailsHeart.classList.add("active");
+}
+
+detailsHeart.addEventListener("click", function () {
+    addToWishlist(id);
+    detailsHeart.classList.add("active");
+});
