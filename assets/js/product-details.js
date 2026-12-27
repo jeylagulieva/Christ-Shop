@@ -38,3 +38,7 @@ minusBtn.addEventListener("click", function () {
         count.textContent = number;
     }
 });
+
+document.querySelector(".details-cart").addEventListener("click", function () {
+    addToCart(id, number);
+});

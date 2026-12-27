@@ -1393,3 +1393,21 @@ footer {
         padding: 0 25px;
     }
 }
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.cart-item img {
+    width: 65px;
+}
+
+.cart-item h4 {
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 20px;
+    color: #4d4d4d;
+}
