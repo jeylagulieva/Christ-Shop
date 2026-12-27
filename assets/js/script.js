@@ -3,6 +3,7 @@ const headerBottom = document.querySelector(".header-bottom");
 const menuBtn = document.querySelector(".menu-btn");
 const menuIcon = document.querySelector(".menu-btn i");
 const menu = document.querySelector(".menu");
+const blogLink = document.querySelector('.menu a[href="index.html#blog"]');
 const searchBtn = document.querySelector(".search-btn");
 const searchIcon = document.querySelector(".search-btn i");
 const searchBox = document.querySelector(".search-box");
@@ -12,6 +13,12 @@ menuBtn.addEventListener("click", function () {
     menu.classList.toggle("open");
     menuIcon.classList.toggle("fa-bars");
     menuIcon.classList.toggle("fa-xmark");
+});
+
+blogLink.addEventListener("click", function () {
+    menu.classList.remove("open");
+    menuIcon.classList.add("fa-bars");
+    menuIcon.classList.remove("fa-xmark");
 });
 
 searchBtn.addEventListener("click", function () {
