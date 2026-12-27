@@ -463,3 +463,133 @@ header {
         bottom: 15px;
     }
 }
+
+#banners {
+    padding: 120px 0 30px;
+}
+
+.banner-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner {
+    position: relative;
+    width: 49%;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.banner-right {
+    right: 35px;
+}
+
+.banner-left {
+    left: 45px;
+}
+
+.banner-text h3 {
+    font-size: 28px;
+    line-height: 40px;
+    color: #4d4d4d;
+}
+
+.banner-text h2 {
+    margin-bottom: 16px;
+    font-size: 36px;
+    line-height: 40px;
+    color: #4d4d4d;
+}
+
+.banner-text span {
+    color: #e11515;
+}
+
+.banner-right h3,
+.banner-right h2 {
+    color: white;
+}
+
+.banner-right h3 {
+    font-size: 30px;
+}
+
+.banner-right h2 {
+    margin-bottom: 23px;
+    font-size: 40px;
+}
+
+.shop-btn {
+    display: inline-block;
+    padding: 0 25px;
+    border: 2px solid white;
+    border-radius: 5px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 32px;
+}
+
+.shop-btn:hover {
+    background-color: white;
+}
+
+.shop-link {
+    padding-bottom: 3px;
+    border-bottom: 1px solid #e11515;
+    color: #e11515;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.shop-link:hover {
+    border-color: #4d4d4d;
+    color: #4d4d4d;
+}
+
+@media (max-width: 991px) {
+    .banner-row {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .banner {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .banner-right {
+        right: 30px;
+    }
+
+    .banner-left {
+        left: 30px;
+    }
+
+    .banner-text h3 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .banner-text h2 {
+        margin-bottom: 10px;
+        font-size: 24px;
+        line-height: 24px;
+    }
+
+    .shop-btn {
+        padding: 0 20px;
+        font-size: 11px;
+        line-height: 28px;
+    }
+}
