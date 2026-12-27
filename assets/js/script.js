@@ -39,3 +39,17 @@ window.addEventListener("scroll", function () {
         headerBottom.classList.remove("sticky");
     }
 });
+
+const upBtn = document.querySelector(".up-btn");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        upBtn.classList.add("show");
+    } else {
+        upBtn.classList.remove("show");
+    }
+});
+
+upBtn.addEventListener("click", function () {
+    window.scrollTo(0, 0);
+});
