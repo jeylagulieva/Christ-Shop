@@ -706,3 +706,138 @@ header {
         width: 100%;
     }
 }
+
+#reviews {
+    padding: 100px 0 65px;
+    background-color: #e5e9ee;
+    background-image: url("../images/testimonial-bg.png");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.review-slider {
+    width: 71%;
+}
+
+.review img {
+    width: 114px;
+    height: 114px;
+    margin-bottom: 22px;
+    border-radius: 50%;
+}
+
+.review p {
+    margin-bottom: 22px;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 30px;
+    color: #4d4d4d;
+}
+
+.review h3 {
+    font-size: 20px;
+    line-height: 30px;
+    color: #4d4d4d;
+}
+
+#reviews .swiper-pagination {
+    position: static;
+    margin-top: 90px;
+}
+
+#reviews .swiper-pagination-bullet {
+    width: 20px;
+    height: 20px;
+    margin: 0 5px;
+    padding: 5px;
+    border: 1px solid transparent;
+    background-color: #7d7d7d;
+    background-clip: content-box;
+    opacity: 1;
+}
+
+#reviews .swiper-pagination-bullet-active {
+    border-color: #7d7d7d;
+}
+
+#newsletter {
+    padding: 100px 0;
+    text-align: center;
+}
+
+#newsletter .section-title {
+    margin-bottom: 20px;
+}
+
+.newsletter-text {
+    width: 62%;
+    margin: 0 auto 55px;
+    font-size: 17px;
+    line-height: 27px;
+}
+
+.newsletter-form {
+    display: flex;
+    width: 44%;
+    margin: 0 auto;
+}
+
+.newsletter-form input {
+    width: 73%;
+    height: 45px;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    font-family: "Lora", serif;
+}
+
+.newsletter-form button {
+    width: 27%;
+    height: 45px;
+    background-color: #83a931;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.newsletter-form button:hover {
+    background-color: #92bd37;
+}
+
+.newsletter-message {
+    margin-top: 20px;
+    color: #83a931;
+}
+
+@media (max-width: 991px) {
+    .review-slider {
+        width: 92%;
+    }
+
+    .newsletter-text {
+        width: 98%;
+    }
+
+    .newsletter-form {
+        width: 70%;
+    }
+}
+
+@media (max-width: 767px) {
+    .review-slider,
+    .newsletter-text,
+    .newsletter-form {
+        width: 100%;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+        text-align: center;
+    }
+}

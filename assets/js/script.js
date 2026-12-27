@@ -39,13 +39,3 @@ window.addEventListener("scroll", function () {
         headerBottom.classList.remove("sticky");
     }
 });
-
-const heroSlider = new Swiper(".hero-slider", {
-    loop: true,
-    effect: "fade",
-    speed: 500,
-    pagination: {
-        el: ".hero-slider .swiper-pagination",
-        clickable: true
-    }
-});
