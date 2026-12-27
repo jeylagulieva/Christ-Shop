@@ -16,6 +16,7 @@ function showWishlist() {
                 <td class="in-stock">IN STOCK</td>
                 <td>$${product.price}</td>
                 <td><button class="cart-add" data-id="${id}">ADD TO CART</button></td>
+                <td><button class="delete-btn" data-id="${id}"><i class="fa-regular fa-trash-can"></i></button></td>
             </tr>
         `;
     });
@@ -27,6 +28,13 @@ function showWishlist() {
     document.querySelectorAll(".wishlist-rows .cart-add").forEach(function (btn) {
         btn.addEventListener("click", function () {
             addToCart(btn.dataset.id, 1);
+        });
+    });
+
+    document.querySelectorAll(".wishlist-rows .delete-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            changeWishlist(btn.dataset.id);
+            showWishlist();
         });
     });
 }

@@ -50,6 +50,6 @@ if (wishlist.includes(id)) {
 }
 
 detailsHeart.addEventListener("click", function () {
-    addToWishlist(id);
-    detailsHeart.classList.add("active");
+    changeWishlist(id);
+    detailsHeart.classList.toggle("active");
 });

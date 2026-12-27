@@ -93,6 +93,7 @@ function showCart() {
                     <h4>${product.name}</h4>
                     <p>${item.count} x $${product.price}</p>
                 </div>
+                <button class="delete-btn" data-id="${item.id}"><i class="fa-regular fa-trash-can"></i></button>
             </div>
         `;
     });
@@ -103,6 +104,20 @@ function showCart() {
 
     cartCount.textContent = count;
     cartTotal.textContent = "$" + total;
+
+    document.querySelectorAll(".cart-items .delete-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            removeFromCart(btn.dataset.id);
+        });
+    });
+}
+
+function removeFromCart(id) {
+    cart = cart.filter(function (item) {
+        return item.id !== id;
+    });
+
+    saveCart();
 }
 
 function saveCart() {
@@ -140,8 +155,12 @@ function saveWishlist() {
     localStorage.setItem("wishlist", JSON.stringify(wishlist));
 }
 
-function addToWishlist(id) {
-    if (!wishlist.includes(id)) {
+function changeWishlist(id) {
+    if (wishlist.includes(id)) {
+        wishlist = wishlist.filter(function (item) {
+            return item !== id;
+        });
+    } else {
         wishlist.push(id);
     }
 
@@ -156,7 +175,7 @@ heartBtns.forEach(function (btn) {
     }
 
     btn.addEventListener("click", function () {
-        addToWishlist(id);
-        btn.classList.add("active");
+        changeWishlist(id);
+        btn.classList.toggle("active");
     });
 });
